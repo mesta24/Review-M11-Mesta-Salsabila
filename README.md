@@ -1,5 +1,6 @@
 # Review-M11-Mesta-Salsabila
-
+# Nama : Mesta-Salsabila
+# NPM  : 1052600032
 # Analisis Paper: NusaX – Multilingual Sentiment Analysis
 
 ## 1. Deskripsi Permasalahan
@@ -53,4 +54,11 @@ Model deep learning tidak selalu unggul pada semua bahasa. Kemiripan bahasa dan 
 - **Paper:** https://aclanthology.org/2023.eacl-main.57/
 - **Repository acuan:** https://github.com/IndoNLP/nusax
   
-## 6. Tampilan Screenshoot Dari Google Collab
+## 7. Tampilan Screenshoot Dari Google Collab
+<img width="1026" height="635" alt="image" src="https://github.com/user-attachments/assets/e92769f5-3a8a-4cec-8189-98e84c701c1e" />
+<img width="951" height="747" alt="image" src="https://github.com/user-attachments/assets/1a07d388-c190-49fd-a121-14792eff67fe" />
+<img width="791" height="500" alt="image" src="https://github.com/user-attachments/assets/7434775d-a2f4-48ba-a47b-035e97a6444d" />
+<img width="1826" height="602" alt="image" src="https://github.com/user-attachments/assets/00567a0f-4a0c-40f9-9715-41ac9c9363eb" />
+
+
+
